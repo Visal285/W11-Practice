@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Project Setup
 
 ### 1. Install dependencies
@@ -21,3 +22,6 @@ flutter run
 Make sure that a Web browser (Chrome or Edge) is available as a target device.
 
 **Important:** Execute these commands from the root directory of your Flutter project.
+=======
+# W11-Practice
+>>>>>>> origin/main
